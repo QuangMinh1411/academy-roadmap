@@ -1,0 +1,8 @@
+# Tiến độ cá nhân không nên công khai
+*progress*.json
+*tien-do*.json
+*backup*.json
+.env
+.env.*
+.DS_Store
+__pycache__/
